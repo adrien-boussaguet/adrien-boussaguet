@@ -4,7 +4,7 @@ Physics student at Université Toulouse III - Paul Sabatier (Intensive Program).
 Focusing on computational physics, numerical modeling, and data analysis.
 
 ### 🔬 Featured Projects
-- **[Mach-Zehnder N-Paths Generalization](./mach-zehnder-n-paths)**: Matrix algebra, unitary operators, and quantum optics simulations.
+- **[Mach-Zehnder N-Paths Generalization]([./mach-zehnder-n-paths](https://github.com/adrien-boussaguet/mach-zehnder-n-paths))**: Matrix algebra, unitary operators, and quantum optics simulations.
 - **[Protostellar Astrochemistry Pipeline](./protostellar-astrochemistry-pipeline)**: Data-processing pipeline for 1,800+ simulation outputs (Nautilus/APE).
 
 ### 🛠 Tech Stack
